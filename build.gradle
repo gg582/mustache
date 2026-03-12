@@ -1,0 +1,43 @@
+
+plugins {
+
+    id 'java'
+
+    id 'application'
+
+    id 'org.graalvm.buildtools.native' version '0.9.28'
+
+}
+
+
+
+group = 'com.mustache'
+
+version = '1.0-SNAPSHOT'
+
+
+
+repositories {
+
+    mavenCentral()
+
+}
+
+
+
+dependencies {
+
+    implementation 'info.picocli:picocli:4.7.5'
+
+    annotationProcessor 'info.picocli:picocli-codegen:4.7.5'
+
+}
+
+
+
+application {
+
+    mainClass = 'com.mustache.MustacheApp'
+
+}
+
